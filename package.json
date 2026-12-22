@@ -1,0 +1,12 @@
+{
+  "name": "vcomply-m2-nodejs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node cli.mjs",
+    "dev": "node --watch cli.mjs",
+    "practice:2": "node colors.mjs",
+    "test": "node --test"
+  },
+  "dependencies": { "picocolors": "1.1.1" }
+}
